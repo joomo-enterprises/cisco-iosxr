@@ -91,8 +91,7 @@ configuration templates and detection scripts an operator applies and owns.
 - Ingest: `build-ingest.py` emits the mongosh payload; two figures per article
   (labeled hero top, unlabeled companion before the closing Next).
 - GitHub: `github.com/joomo-enterprises/cisco-iosxr`, `main`, release
-  **v1.0.0** with `cisco-iosxr-docs.zip` (`zip -r`, 22 files, 43,800 bytes,
-  sha256 `f99b0663…`).
+  **v1.0.0** with `cisco-iosxr-docs.zip` (`zip -r`, 22 files, ~44 KB).
 - Download item: `6b11d86ce2902928117a565d` —
   `cisco-iosxr-cve-2026-20274-documentation-set`, kind download,
   `series: cisco-iosxr-part-`, `topic_slug: network-hardware`, v1.0.0, 43 KB;
