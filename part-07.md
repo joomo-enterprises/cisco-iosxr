@@ -30,7 +30,7 @@ One release, three families. That is what a mature audit of a very large C codeb
 
 ## The correction
 
-The parent corpus file describes this as "CVE-2026-20274..20280 (2 critical)". Cisco describes a hardening release. Those are different claims, and this series does not repeat the first one.
+The parent corpus file's scoring context treats the set as a critical-severity event. Cisco describes a hardening release. Those are different claims, and this series does not repeat the first one.
 
 What is documented: the release, the identifiers, the three CWE mappings, the internal-discovery framing, and the field-reported CSC defects.
 
